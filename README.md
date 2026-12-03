@@ -2,6 +2,8 @@
 
 Paper: https://arxiv.org/abs/2609.33318
 
+Supplementary material: [supplementary/PIC-UIE_supplementary.pdf](supplementary/PIC-UIE_supplementary.pdf)
+
 PIC-UIE is a lightweight underwater image enhancement model in YCbCr space.
 Monocular depth is used only as training supervision. Inference takes RGB images and
 does not require depth maps.
