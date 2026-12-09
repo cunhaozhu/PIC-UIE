@@ -1,5 +1,7 @@
 # PIC-UIE: Predicting Image-Adaptive Corrections for Lightweight Underwater Image Enhancement
 
+Accepted to AAAI 2027.
+
 Paper: https://arxiv.org/abs/2609.33318
 
 Project page: https://cunhaozhu.github.io/PIC-UIE/
